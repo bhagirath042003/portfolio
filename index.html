@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bhagirath More, video editor</title>
+<meta name="description" content="Portfolio of Bhagirath More, video editor and motion designer. Creative, brand, medical, food and real estate reels.">
+<meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Turns the portrait purple -->
+<svg width="0" height="0" class="defs" aria-hidden="true"><filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix values=".3 .59 .11 0 0 .3 .59 .11 0 0 .3 .59 .11 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues=".03 .25 .62 .95"/><feFuncG type="table" tableValues="0 .04 .3 .86"/><feFuncB type="table" tableValues=".08 .6 1 1"/></feComponentTransfer></filter></svg>
+
+<header class="bar">
+  <a class="name" href="#top">Bhagirath More</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="glow"></div>
+    <div class="beam b1" data-speed=".28"><i></i></div>
+    <div class="beam b2" data-speed="-.18"><i></i></div>
+    <div class="portrait" id="portrait"><img src="bhagirath.png" width="1146" height="1372" alt="Bhagirath More wearing sunglasses"></div>
+    <div class="beam b3" data-speed=".4"><i></i></div>
+    <div class="shade"></div>
+    <div class="intro">
+      <h1><span><b>Bhagirath</b></span><span><b>More</b></span></h1>
+      <p>Video editor and motion designer</p>
+      <a class="btn" href="#work">Watch my reels</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div><h2>About me</h2><p>I’m a video editor and visual storyteller. I bring ideas to life through clean editing, dynamic visuals and purposeful storytelling.</p></div>
+    <div><h2>Skills</h2><ul><li>Video editing</li><li>Motion graphics</li><li>AI workflow</li></ul></div>
+    <div><h2>Software</h2><ul class="tools"><li title="Premiere Pro">Pr</li><li title="After Effects">Ae</li><li title="Photoshop">Ps</li><li title="AI tools">AI</li></ul></div>
+  </section>
+
+  <div class="work" id="work">
+    <div class="beam w1" data-speed=".22"><i></i></div>
+    <div class="beam w2" data-speed="-.2"><i></i></div>
+    <section aria-labelledby="h-creative"><div class="head"><h2 id="h-creative">Creative edits</h2><p>Doctors step inside the body to explain it</p></div><div class="rail" data-group="creative"></div></section>
+    <section class="split" aria-labelledby="h-brands"><div class="head"><h2 id="h-brands">Brands</h2><p>Skincare product reels</p></div><div class="rail" data-group="brands"></div></section>
+    <section aria-labelledby="h-mine"><div class="head"><h2 id="h-mine">My edits</h2><p>Real estate, food and health explainers</p></div><div class="rail" data-group="mine"></div></section>
+  </div>
+
+  <section class="exp" id="experience" aria-labelledby="h-exp">
+    <div class="exp-head"><h2 id="h-exp">Experience</h2><p class="years"><b>3.5+</b> years in video editing and motion graphics</p></div>
+    <ol class="jobs">
+      <li><p class="when">Jul 2025 – Present</p><h3>Priss Entertainment Pvt. Ltd.</h3><p class="role-name">Senior Video Editor</p><p>Engaging content for social media, reels and promotional videos.</p></li>
+      <li><p class="when">Jan 2023 – Jun 2025</p><h3>Undezyn</h3><p class="role-name">Senior Video Editor</p><p>YouTube videos, brand content and creative projects.</p></li>
+    </ol>
+    <h2 class="edu-title">Education</h2>
+    <ol class="edu">
+      <li><p class="when">2021 – 2023</p><h3>MAAC Institute</h3><p>Motion graphics</p></li>
+      <li><p class="when">2019 – 2024</p><h3>Somaiya University</h3><p>B.Com</p></li>
+    </ol>
+  </section>
+  <section class="thanks" id="contact">
+    <div class="glow"></div>
+    <div class="beam t1" data-speed=".3"><i></i></div>
+    <h2>Thank you</h2>
+    <p>Have a video in mind? Let’s create something great together.</p>
+    <div class="links"><a class="btn" href="mailto:morebhagirath29@gmail.com">morebhagirath29@gmail.com</a><a class="btn quiet" href="https://www.instagram.com/mr.viratian_.18/" target="_blank" rel="noopener">@mr.viratian_.18</a></div>
+  </section>
+</main>
+
+<dialog id="player" aria-labelledby="p-title">
+  <div class="stage">
+    <video id="p-video" controls playsinline></video>
+    <div class="info">
+      <h2 id="p-title"></h2><p id="p-meta"></p>
+      <div class="ctl"><button type="button" id="p-prev">Previous</button><button type="button" id="p-next">Next</button><button type="button" id="p-close">Close</button></div>
+    </div>
+  </div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
