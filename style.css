@@ -30,7 +30,7 @@ h1 span{display:block;overflow:hidden;padding-top:.06em}h1 b{display:block;font-
 @keyframes up{from{transform:translateY(105%)}}
 .intro p{font-size:clamp(18px,1.7vw,24px);font-weight:500;margin:16px 0 22px}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--lilac);color:var(--deep);font-weight:700;transition:background .2s}.btn:hover{background:#dcc4ff}
-.btn.quiet{background:#2a1552;color:#fff}.btn.quiet:hover{background:#3d2175}
+.btn.wa{gap:10px;background:#25d366;color:#06210f}.btn.wa:hover{background:#5be58d}
 
 .about{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:clamp(32px,5vw,80px);padding:clamp(64px,8vw,120px) var(--side)}
 .about h2,.work h2{font-size:clamp(50px,6vw,92px)}.about h2{margin-bottom:18px;font-size:clamp(50px,5.4vw,84px)}
